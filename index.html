@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EdTech Course Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">DeepTech</div>
+    <nav>
+      <a href="#">Courses</a>
+      <a href="#">About</a>
+      <a href="#">Login</a>
+    </nav>
+    <button id="themeToggle" class="theme-btn">🌙</button>
+
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Learn Smarter with DeepTech</h1>
+    <p>Psychology-driven education for future developers</p>
+    <button>Explore Courses</button>
+  </section>
+
+  <!-- Filters -->
+  <section class="filters">
+    <select id="categoryFilter">
+      <option value="All">All Categories</option>
+      <option value="Frontend">Frontend</option>
+      <option value="Backend">Backend</option>
+    </select>
+
+    <select id="levelFilter">
+      <option value="All">All Levels</option>
+      <option value="Beginner">Beginner</option>
+      <option value="Advanced">Advanced</option>
+    </select>
+  </section>
+
+  <!-- Courses -->
+  <section class="courses" id="courseContainer">
+    <!-- Dynamic course cards -->
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 DeepTech. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
